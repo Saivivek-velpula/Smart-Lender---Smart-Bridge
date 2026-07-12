@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Lender - Applicant Credit Approval Prediction</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="/" class="logo">
+        <div class="logo-icon">$</div>
+        Smart<span>Lender</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="card card-hero">
+        <h1>Predict Applicant Credit Approval Instantly</h1>
+        <p>
+          Smart Lender uses advanced machine learning classifiers to assess applicant credibility. 
+          By evaluating key financial and demographic attributes, our system helps financial institutions 
+          make faster, more consistent, and objective lending decisions.
+        </p>
+        <div class="features-list" style="text-align: left; margin: 1.5rem 0 2rem 0; background: rgba(255,255,255,0.02); padding: 1.5rem; border-radius: 12px; border: 1px solid var(--border);">
+          <h3 style="margin-bottom: 0.75rem; font-size: 1.1rem;">Features Evaluated:</h3>
+          <ul style="list-style-type: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; font-size: 0.9rem; color: var(--text-secondary);">
+            <li>✓ Applicant & Co-applicant Income</li>
+            <li>✓ Credit History Credibility</li>
+            <li>✓ Loan Amount & Term Ratio</li>
+            <li>✓ Demographic Profile (Property, Dependents)</li>
+            <li>✓ Education & Employment Status</li>
+            <li>✓ Marital & Family Status</li>
+          </ul>
+        </div>
+        <a href="/predict" class="btn">Start New Assessment</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Smart Lender Inc. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Applicant Credit Assessment - Smart Lender</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="/" class="logo">
+        <div class="logo-icon">$</div>
+        Smart<span>Lender</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="card">
+        <div class="form-title">
+          New Loan Assessment
+          <span class="form-subtitle">Fill in the applicant details to evaluate credibility.</span>
+        </div>
+
+        <form action="/submit" method="POST">
+          <div class="form-grid">
+            
+            <!-- Demographic / Personal Info -->
+            <div class="form-group">
+              <label for="Gender">Gender</label>
+              <select name="Gender" id="Gender" required>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="Married">Married</label>
+              <select name="Married" id="Married" required>
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="Dependents">Dependents</label>
+              <select name="Dependents" id="Dependents" required>
+                <option value="0">0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3+">3+</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="Education">Education</label>
+              <select name="Education" id="Education" required>
+                <option value="Graduate">Graduate</option>
+                <option value="Not Graduate">Not Graduate</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="Self_Employed">Self Employed</label>
+              <select name="Self_Employed" id="Self_Employed" required>
+                <option value="No">No</option>
+                <option value="Yes">Yes</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="Property_Area">Property Area</label>
+              <select name="Property_Area" id="Property_Area" required>
+                <option value="Semiurban">Semiurban</option>
+                <option value="Urban">Urban</option>
+                <option value="Rural">Rural</option>
+              </select>
+            </div>
+
+            <!-- Financial Information -->
+            <div class="form-group">
+              <label for="ApplicantIncome">Applicant Income ($ / Month)</label>
+              <input type="number" name="ApplicantIncome" id="ApplicantIncome" min="0" placeholder="e.g. 5400" required>
+            </div>
+
+            <div class="form-group">
+              <label for="CoapplicantIncome">Co-Applicant Income ($ / Month)</label>
+              <input type="number" name="CoapplicantIncome" id="CoapplicantIncome" min="0" placeholder="e.g. 1500" value="0" required>
+            </div>
+
+            <div class="form-group">
+              <label for="LoanAmount">Loan Amount (in Thousands $)</label>
+              <input type="number" name="LoanAmount" id="LoanAmount" min="1" placeholder="e.g. 120 (for $120,000)" required>
+            </div>
+
+            <div class="form-group">
+              <label for="Loan_Amount_Term">Loan Amount Term (Months)</label>
+              <input type="number" name="Loan_Amount_Term" id="Loan_Amount_Term" min="1" placeholder="e.g. 360" value="360" required>
+            </div>
+
+            <!-- Credit History (Crucial Feature) -->
+            <div class="form-group full-width">
+              <label for="Credit_History">Credit History Status</label>
+              <select name="Credit_History" id="Credit_History" required>
+                <option value="1.0">Good Credit History (Previous loans paid back on time)</option>
+                <option value="0.0">Bad/No Credit History (Previous defaults or no history)</option>
+              </select>
+            </div>
+
+          </div>
+
+          <div style="display: flex; gap: 1rem; justify-content: flex-end;">
+            <a href="/" class="btn btn-secondary">Cancel</a>
+            <button type="submit" class="btn">Evaluate Application</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Smart Lender Inc. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
