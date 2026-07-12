@@ -19,5 +19,3 @@
 8.Project Demonstration
 
 SmartLender- project source code
-
-Replace the placeholder files with your team's project deliverables.
