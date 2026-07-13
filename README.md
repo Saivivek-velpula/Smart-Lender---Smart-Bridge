@@ -1,4 +1,3 @@
-
 **Repository Structure**
 
 1.Brainstorming & Ideation
@@ -18,3 +17,10 @@
 8.Project Demonstration
 
 SmartLender- project source code
+
+## 🎥 Project Demo Video
+
+The complete demo video is available on Google Drive:
+
+**Google Drive:**  
+https://drive.google.com/file/d/1UDhweLK8S-gNezf_hIQQygOYryGcWFIC/view?usp=sharing
